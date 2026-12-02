@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品二区株洲_株洲视频社区_本地影像与创作者作品</title>
+<meta name="description" content="极品二区株洲是一个聚焦株洲本地影像的视频品牌社区，收录株洲街头纪实、湘江风光、工厂记忆、方言短剧与创作者访谈等具体条目，适合想了解株洲影像与本地创作的人浏览。">
+<meta name="keywords" content="株洲视频社区,湘江影像,株洲方言短剧,株洲街头纪实,本地创作者">
+<style>
+:root{
+  --ink:#161a1d;
+  --ink-2:#3a434a;
+  --ink-3:#6b767f;
+  --line:#e2e6e8;
+  --line-2:#d2d8dc;
+  --bg:#f6f7f5;
+  --panel:#ffffff;
+  --brand:#0f5c4a;
+  --brand-2:#127a60;
+  --accent:#c8531f;
+  --accent-soft:#fdf0e8;
+  --brand-soft:#e8f3ef;
+  --radius:10px;
+  --radius-s:6px;
+  --shadow:0 1px 2px rgba(22,26,29,.06),0 6px 18px rgba(22,26,29,.05);
+  --shadow-s:0 1px 2px rgba(22,26,29,.07);
+  --ann-h:38px;
+  --head-h:64px;
+  --maxw:1320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.2px}
+p{margin:0 0 .8em}
+ul,ol{margin:0 0 .8em;padding-left:1.25em}
+li{margin:.2em 0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- 吸顶公告条 ---------- */
+.announce{
+  position:sticky;top:0;z-index:60;
+  background:var(--ink);
+  color:#e9edee;
+  font-size:12.5px;
+  letter-spacing:.3px;
+}
+.announce .ann-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  height:var(--ann-h);display:flex;align-items:center;gap:14px;
+  overflow:hidden;white-space:nowrap;
+}
+.announce .dot{width:6px;height:6px;border-radius:50%;background:#4ecfa4;flex:none;box-shadow:0 0 0 3px rgba(78,207,164,.18)}
+.announce b{color:#fff;font-weight:600}
+.announce .ann-link{margin-left:auto;color:#a9e6d2;flex:none}
+.announce .ann-link:hover{color:#fff}
+
+/* ---------- 吸顶页头 ---------- */
+.site-header{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:saturate(140%) blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  height:var(--head-h);display:flex;align-items:center;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{font-size:16.5px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.brand-sub{display:block;font-size:10.5px;color:var(--ink-3);font-weight:500;letter-spacing:2px;line-height:1.2}
+.main-nav{display:flex;gap:2px;margin-left:6px;flex-wrap:wrap}
+.main-nav a{
+  padding:6px 10px;border-radius:var(--radius-s);font-size:14px;color:var(--ink-2);
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.search-box{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:999px;padding:3px 4px 3px 12px;background:#fff}
+.search-box input{
+  border:0;outline:none;background:transparent;width:132px;font-size:13.5px;color:var(--ink);
+  padding:3px 0;
+}
+.search-box input::placeholder{color:#9aa4ab}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:5px 12px;font-size:12.5px;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.btn-ghost{
+  border:1px solid var(--line-2);background:#fff;border-radius:999px;
+  padding:6px 14px;font-size:13px;color:var(--ink-2);cursor:pointer;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 82% -10%, rgba(18,122,96,.14), transparent 70%),
+    radial-gradient(700px 300px at 8% 0%, rgba(200,83,31,.10), transparent 70%),
+    linear-gradient(180deg,#fff 0%,#f4f7f5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1px;
+  color:var(--brand);background:var(--brand-soft);border:1px solid #cfe6de;
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);letter-spacing:1px;line-height:1.22;
+  color:#0d1a16;
+}
+.hero h1 .hl{color:var(--brand);position:relative}
+.hero-lead{
+  margin-top:16px;font-size:15.5px;color:var(--ink-2);max-width:36em;
+}
+.hero-stats{display:flex;gap:26px;margin:22px 0 24px;flex-wrap:wrap}
+.hero-stats .st b{display:block;font-size:21px;color:var(--brand);letter-spacing:.5px}
+.hero-stats .st span{font-size:12.5px;color:var(--ink-3)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{
+  display:inline-block;background:var(--brand);color:#fff;border-radius:999px;
+  padding:11px 24px;font-size:14.5px;font-weight:600;box-shadow:0 6px 16px rgba(15,92,74,.22);
+}
+.btn-primary:hover{background:var(--brand-2)}
+.btn-line{
+  display:inline-block;border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:11px 22px;font-size:14.5px;
+}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block}
+.hero-badge{
+  position:absolute;right:6px;bottom:2px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:10px 14px;box-shadow:var(--shadow);font-size:12.5px;color:var(--ink-2);
+}
+.hero-badge b{display:block;color:var(--brand);font-size:15px;letter-spacing:.5px}
+
+/* ---------- 布局：三栏门户 ---------- */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:30px 20px 0;
+  display:grid;grid-template-columns:176px minmax(0,1fr) 248px;gap:26px;align-items:start;
+}
+.sec-anchor{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+
+/* 左频道索引 */
+.channel-col{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-s);
+}
+.panel-h{
+  padding:12px 14px;border-bottom:1px solid var(--line);font-size:12.5px;font-weight:700;
+  letter-spacing:1.4px;color:var(--ink-3);
+}
+.chan-list{list-style:none;margin:0;padding:6px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:var(--radius-s);font-size:13.5px;color:var(--ink-2);
+}
+.chan-list a span.n{font-size:11px;color:#9aa4ab}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand)}
+.chan-list a.on{background:var(--brand-soft);color:var(--brand);font-weight:600}
+.side-note{padding:12px 14px;font-size:12.5px;color:var(--ink-3);line-height:1.7;border-top:1px dashed var(--line)}
+
+/* 右辅助栏 */
+.aside-col{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);display:grid;gap:18px}
+.rank-list{list-style:none;margin:0;padding:8px 12px 12px}
+.rank-list li{display:flex;gap:9px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{
+  flex:none;width:19px;height:19px;border-radius:5px;background:#eef1f0;color:var(--ink-3);
+  font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.rank-list li:nth-child(1) .no{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .no{background:#e3b23c;color:#fff}
+.rank-list li:nth-child(3) .no{background:var(--accent);color:#fff}
+.rank-list .rk-t{font-weight:600;color:var(--ink)}
+.rank-list .rk-m{display:block;font-size:11.5px;color:var(--ink-3);font-weight:400}
+.update-feed{list-style:none;margin:0;padding:8px 14px 14px;font-size:13px}
+.update-feed li{padding:6px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.update-feed li:last-child{border-bottom:0}
+.update-feed b{color:var(--ink);font-weight:600}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px 14px}
+.tag-cloud a{
+  font-size:12px;padding:3px 9px;border-radius:999px;background:#f1f4f3;color:var(--ink-2);
+  border:1px solid transparent;
+}
+.tag-cloud a:hover{background:var(--brand-soft);color:var(--brand);border-color:#cfe6de}
+
+/* 主内容栏 */
+.main-col{display:grid;gap:26px;min-width:0}
+.block{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-s);padding:22px 24px 24px;
+}
+.block-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.block-hd h2{font-size:19px;letter-spacing:.4px}
+.block-hd .sub{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+.block-hd .more{font-size:12.5px;color:var(--brand);white-space:nowrap}
+.block-hd .more:hover{text-decoration:underline}
+.eyebrow{font-size:11.5px;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:6px}
+
+/* 概览 */
+.overview p{color:var(--ink-2);font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s,transform .15s;
+}
+.card:hover{border-color:#bcd6cf;box-shadow:var(--shadow);transform:translateY(-2px)}
+.card .thumb{position:relative;aspect-ratio:4/3;background:#e9edec;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .badge{
+  position:absolute;left:8px;top:8px;background:rgba(15,92,74,.92);color:#fff;
+  font-size:11px;padding:2px 8px;border-radius:999px;letter-spacing:.5px;
+}
+.card .body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:14.5px;line-height:1.45}
+.card .tags{display:flex;flex-wrap:wrap;gap:5px}
+.card .tags span{font-size:11px;color:var(--brand);background:var(--brand-soft);padding:1px 7px;border-radius:999px}
+.card .desc{font-size:12.5px;color:var(--ink-3);line-height:1.65;flex:1}
+.card .meta{display:flex;justify-content:space-between;font-size:11.5px;color:#8b959c;border-top:1px dashed var(--line);padding-top:7px}
+.card .meta b{color:var(--accent);font-weight:700}
+
+/* 更新列表 */
+.feed-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.feed-list li{
+  display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.feed-list li:last-child{border-bottom:0}
+.feed-list .ft{font-weight:600;color:var(--ink)}
+.feed-list .fd{color:var(--ink-3);font-size:12.5px}
+.feed-list .tm{font-size:11.5px;color:#98a2a9;white-space:nowrap}
+.feed-list li.is-new .ft::after{
+  content:"NEW";font-size:9.5px;color:#fff;background:var(--accent);border-radius:3px;
+  padding:1px 4px;margin-left:6px;vertical-align:2px;letter-spacing:.5px;
+}
+
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:5px 14px;font-size:13px;cursor:pointer;transition:.15s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-result{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fitem{
+  border:1px solid var(--line);border-radius:var(--radius-s);padding:10px 12px;background:#fcfdfc;
+}
+.fitem b{display:block;font-size:13.5px}
+.fitem span{font-size:12px;color:var(--ink-3)}
+.empty-note{
+  display:none;padding:18px;border:1px dashed var(--line-2);border-radius:var(--radius-s);
+  color:var(--ink-3);font-size:13.5px;text-align:center;
+}
+.empty-note.show{display:block}
+
+/* 深度解析 */
+.deep h2{font-size:19px;margin-bottom:6px}
+.deep .lead{color:var(--ink-3);font-size:13px;margin-bottom:14px}
+.deep h3{font-size:15.5px;color:var(--brand);margin:18px 0 8px;padding-left:10px;border-left:3px solid var(--brand)}
+.deep p{font-size:14.5px;color:var(--ink-2)}
+.deep ul{font-size:14px;color:var(--ink-2)}
+.deep ul li b{color:var(--ink)}
+.compare{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 4px;
+}
+.compare .cp{border:1px solid var(--line);border-radius:var(--radius-s);padding:10px 12px;background:#fbfcfb}
+.compare .cp h4{font-size:13px;color:var(--accent);margin-bottom:4px}
+.compare .cp p{font-size:12.5px;color:var(--ink-3);margin:0}
+
+/* 体验路径 */
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.steps li{
+  counter-increment:s;position:relative;padding:12px 14px 12px 52px;
+  border:1px solid var(--line);border-radius:var(--radius-s);background:#fcfdfc;font-size:13.8px;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);position:absolute;left:12px;top:11px;
+  width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.steps li b{color:var(--ink)}
+
+/* FAQ */
+.faq{display:grid;gap:8px}
+.faq details{
+  border:1px solid var(--line);border-radius:var(--radius-s);background:#fcfdfc;overflow:hidden;
+}
+.faq details[open]{border-color:#cfe6de;background:#fff}
+.faq summary{
+  cursor:pointer;padding:11px 40px 11px 14px;font-size:14px;font-weight:600;position:relative;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:17px;font-weight:700;line-height:1;
+}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 14px 13px;font-size:13.5px;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:11px}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cmt{border:1px solid var(--line);border-radius:var(--radius-s);padding:10px 12px;background:#fcfdfc}
+.cmt .who{display:flex;align-items:center;gap:7px;margin-bottom:5px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;color:#fff;background:var(--brand);
+}
+.cmt .who b{font-size:12.5px}
+.cmt .who i{font-size:11px;color:#a2abb1;font-style:normal;margin-left:auto}
+.cmt p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.65}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.news{display:grid;grid-template-columns:96px minmax(0,1fr);gap:11px;border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden;background:#fcfdfc}
+.news img{width:96px;height:100%;object-fit:cover;min-height:86px}
+.news .nbody{padding:9px 10px 9px 0}
+.news h3{font-size:13.5px;line-height:1.45;margin-bottom:4px}
+.news .nd{font-size:11.5px;color:#9aa4ab;margin-bottom:3px}
+.news p{font-size:12px;color:var(--ink-3);margin:0;line-height:1.6}
+
+/* 相关推荐 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rec-tags a{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);border-radius:999px;
+  padding:6px 14px;font-size:13px;color:var(--ink-2);background:#fff;
+}
+.rec-tags a::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.rec-tags a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid #e5ebe8}
+.timeline li{position:relative;padding:0 0 14px 16px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-24px;top:6px;width:9px;height:9px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline .tl-d{font-size:11.5px;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline .tl-t{font-size:14px;font-weight:600;margin:1px 0 2px}
+.timeline .tl-x{font-size:12.5px;color:var(--ink-3)}
+
+/* 页尾 */
+.site-footer{background:#121a18;color:#c3ccc9;margin-top:40px}
+.foot-inner{max-width:var(--maxw);margin:0 auto;padding:38px 20px 22px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.foot-brand .brand-text{color:#fff;font-size:17px}
+.foot-brand p{font-size:12.5px;color:#8f9c98;margin-top:10px;line-height:1.8;max-width:30em}
+.foot-col h4{font-size:12.5px;color:#fff;letter-spacing:1.5px;margin-bottom:10px}
+.foot-col a{display:block;font-size:12.5px;color:#9dabA6;padding:3px 0}
+.foot-col a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid #24302c;margin-top:26px;padding-top:14px;font-size:11.5px;color:#7d8b86;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;line-height:1.8;
+}
+.foot-bottom .data-note{max-width:60em}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1120px){
+  .layout{grid-template-columns:160px minmax(0,1fr) 220px;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 240px}
+  .channel-col{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-visual{order:-1;max-width:520px}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .main-nav{display:none}
+  .head-tools .search-box input{width:96px}
+}
+@media (max-width:740px){
+  :root{--head-h:58px}
+  .layout{grid-template-columns:minmax(0,1fr);padding-top:20px}
+  .aside-col{position:static;grid-template-columns:1fr}
+  .card-grid,.comment-grid,.news-grid,.filter-result,.compare{grid-template-columns:1fr}
+  .block{padding:18px 16px 20px}
+  .hero-inner{padding:28px 16px 30px}
+  .head-inner{gap:10px;padding:0 14px}
+  .brand-sub{display:none}
+  .head-tools .btn-ghost{display:none}
+  .search-box input{width:84px}
+  .feed-list li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .feed-list .tm{display:none}
+  .foot-top{grid-template-columns:1fr}
+  .announce .ann-link{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="ann-inner">
+    <span class="dot" aria-hidden="true"></span>
+    <span><b>本周新增 17 条影像档案</b>：株洲老厂区口述史第 3 辑、湘江夜航延时、田心片区街拍合集已上线</span>
+    <a class="ann-link" href="#updates">查看更新清单 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="极品二区株洲 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="极品二区株洲图形标志">
+        <rect x="1" y="1" width="38" height="38" rx="10" fill="#0f5c4a"/>
+        <path d="M11 13.5v13a1.6 1.6 0 0 0 2.45 1.36l10.2-6.5a1.6 1.6 0 0 0 0-2.72l-10.2-6.5A1.6 1.6 0 0 0 11 13.5Z" fill="#ffffff"/>
+        <circle cx="29" cy="12" r="3.4" fill="#c8531f"/>
+      </svg>
+      <span class="brand-text">极品二区株洲<span class="brand-sub">ZHUZHOU · VIDEO COMMUNITY</span></span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="#overview">影像概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#updates">更新动态</a>
+      <a href="#cats">分类筛选</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+    </nav>
+    <div class="head-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <input id="q" type="search" placeholder="搜条目 / 类型" aria-label="站内条目搜索">
+        <button type="button" id="qbtn">查找</button>
+      </form>
+      <button class="btn-ghost" type="button" id="jumpPicks">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-kicker">株洲本地影像 · 城市纪实 · 创作者社区</span>
+      <h1>极品二区株洲</h1>
+      <p class="hero-lead">一个把镜头扎在株洲城里的影像社区：湘江两岸的晨雾与夜航、田心与清水塘的厂区记忆、街头市井的方言短剧、独立创作者的长短片作品，都在这里按条目建档、按类型可查。</p>
+      <div class="hero-stats">
+        <div class="st"><b>1,240+</b><span>影像条目</span></div>
+        <div class="st"><b>86</b><span>本地创作者</span></div>
+        <div class="st"><b>11</b><span>内容频道</span></div>
+        <div class="st"><b>每周</b><span>三更更新</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#picks">浏览精选条目</a>
+        <a class="btn-line" href="#overview">先看影像概览</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 520 380" role="img" aria-label="株洲湘江与城市天际线影像构图">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#dff0ea"/>
+            <stop offset="1" stop-color="#f7faf8"/>
+          </linearGradient>
+          <linearGradient id="river" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#127a60"/>
+            <stop offset="1" stop-color="#0f5c4a"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="520" height="380" rx="16" fill="url(#sky)"/>
+        <circle cx="404" cy="86" r="34" fill="#f4c98a" opacity=".85"/>
+        <g fill="#c9dcd6">
+          <rect x="42" y="168" width="34" height="96" rx="3"/>
+          <rect x="84" y="140" width="26" height="124" rx="3"/>
+          <rect x="118" y="182" width="42" height="82" rx="3"/>
+          <rect x="170" y="120" width="22" height="144" rx="3"/>
+          <rect x="200" y="160" width="36" height="104" rx="3"/>
+        </g>
+        <g fill="#a8c9c0">
+          <rect x="252" y="148" width="28" height="116" rx="3"/>
+          <rect x="288" y="176" width="40" height="88" rx="3"/>
+          <rect x="336" y="132" width="24" height="132" rx="3"/>
+          <rect x="368" y="170" width="46" height="94" rx="3"/>
+          <rect x="422" y="150" width="26" height="114" rx="3"/>
+        </g>
+        <rect x="0" y="264" width="520" height="116" fill="url(#river)"/>
+        <g stroke="#7fd3ba" stroke-width="2" opacity=".55">
+          <path d="M20 292h150"/><path d="M60 314h190"/><path d="M210 336h240"/><path d="M330 300h160"/>
+        </g>
+        <path d="M0 264h520" stroke="#ffffff" stroke-width="1.5" opacity=".5"/>
+        <g fill="#ffffff" opacity=".9">
+          <rect x="150" y="342" width="46" height="14" rx="3"/>
+          <rect x="238" y="352" width="34" height="11" rx="3"/>
+        </g>
+        <circle cx="66" cy="70" r="7" fill="#0f5c4a"/>
+        <path d="M60 70l5 5 9-11" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="hero-badge"><b>湘江夜航 · 第 4 集</b>今晚 20:00 社区首映</div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="channel-col">
+    <div class="panel">
+      <div class="panel-h">频道索引</div>
+      <ul class="chan-list">
+        <li><a class="on" href="#overview">城市纪实 <span class="n">214</span></a></li>
+        <li><a href="#picks">湘江影像 <span class="n">168</span></a></li>
+        <li><a href="#picks">厂区记忆 <span class="n">132</span></a></li>
+        <li><a href="#updates">方言短剧 <span class="n">97</span></a></li>
+        <li><a href="#updates">街头市井 <span class="n">143</span></a></li>
+        <li><a href="#deep">独立短片 <span class="n">88</span></a></li>
+        <li><a href="#deep">延时与航拍 <span class="n">76</span></a></li>
+        <li><a href="#guide">创作者访谈 <span class="n">54</span></a></li>
+        <li><a href="#faq">器材与拍摄 <span class="n">61</span></a></li>
+        <li><a href="#timeline">档案口述史 <span class="n">45</span></a></li>
+        <li><a href="#news">社区资讯 <span class="n">120</span></a></li>
+      </ul>
+      <div class="side-note">频道按拍摄题材划分，条目数每周一更新；方言短剧与街头市井为当前投稿量最高的两个方向。</div>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main-col">
+
+    <!-- 1 概览 -->
+    <section class="block overview sec-anchor" id="overview">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">OVERVIEW</div>
+          <h2>株洲影像都在拍什么：六个方向与当前值得看的条目</h2>
+          <div class="sub">从城市空间到口述记忆，一次看清本地影像的内容版图</div>
+        </div>
+      </div>
+      <p>株洲的影像创作，长期围绕一条江和一批厂展开。湘江穿城而过，把河东的商业街区、河西的新城与沿岸的工业带串成一条天然的拍摄动线；清水塘、田心、董家塅这些片区，则沉淀了足够多可被记录的厂房、宿舍与生活细节。极品二区株洲把这类素材按题材归档，目前形成六个主要方向。</p>
+      <p>第一类是<strong>城市纪实</strong>，拍的是街道、市场、公交线路与季节变化，代表条目有《芦淞市场凌晨四点》《建设路的梧桐与旧招牌》。第二类是<strong>湘江影像</strong>，以江面晨雾、货船、夜航灯光为主，延时与航拍占比较高。第三类是<strong>厂区记忆</strong>，多为口述史配合老照片扫描，记录的是具体车间、具体工种与班组的日常。</p>
+      <p>第四类是<strong>方言短剧</strong>，用株洲话演绎市井小故事，单集 3 到 8 分钟，节奏快、生活感强。第五类是<strong>独立短片</strong>，多为本地创作者自筹拍摄的剧情片，题材集中在返乡、代际关系和城市搬迁。第六类是<strong>创作者访谈与器材笔记</strong>，讲的是在株洲拍片的具体条件——哪里能取到好机位、雨季怎么处理光线、小团队如何分工。</p>
+      <p>当前值得优先关注的是《湘江夜航》系列的第 4 集与厂区口述史第 3 辑，前者在画面调度上明显成熟，后者补充了 1990 年代班组名单的第一手信息。若只想用一小时建立对这座城市的影像印象，从城市纪实与湘江影像两个方向各挑两条即可。</p>
+    </section>
+
+    <!-- 2 精选卡片 -->
+    <section class="block sec-anchor" id="picks">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">SELECTED</div>
+          <h2>精选影像条目</h2>
+          <div class="sub">按完成度、信息量与社区讨论热度综合挑选</div>
+        </div>
+        <a class="more" href="#updates">看全部更新 →</a>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-xiangjiang-yehang04/400/300" width="400" height="300" loading="lazy" alt="湘江夜航系列第四集江面灯光画面">
+            <span class="badge">湘江影像</span>
+          </div>
+          <div class="body">
+            <h3>湘江夜航 · 第 4 集</h3>
+            <div class="tags"><span>延时摄影</span><span>夜航货船</span><span>河西岸</span></div>
+            <p class="desc">跟拍一艘运砂船从枫溪港到石峰大桥的夜间航程，全程用固定机位与船头视角交替，江面灯光层次清晰，适合想研究夜间曝光的人对照观看。</p>
+            <div class="meta"><span>评分 <b>9.1</b></span><span>播放 3.2 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-changqu-koushu03/400/300" width="400" height="300" loading="lazy" alt="清水塘厂区口述史第三辑车间旧影像">
+            <span class="badge">厂区记忆</span>
+          </div>
+          <div class="body">
+            <h3>清水塘厂区口述史 · 第 3 辑</h3>
+            <div class="tags"><span>口述史</span><span>老照片</span><span>班组档案</span></div>
+            <p class="desc">六位退休工人讲述 1990 年代班组排班与食堂作息，配合扫描的老照片还原车间布局，是研究株洲工业生活细节时绕不开的一条资料。</p>
+            <div class="meta"><span>评分 <b>9.4</b></span><span>播放 1.8 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-lusong-shichen/400/300" width="400" height="300" loading="lazy" alt="芦淞市场凌晨四点街道纪实画面">
+            <span class="badge">城市纪实</span>
+          </div>
+          <div class="body">
+            <h3>芦淞市场凌晨四点</h3>
+            <div class="tags"><span>街头纪实</span><span>早市</span><span>环境声</span></div>
+            <p class="desc">从送货三轮进场拍到第一批顾客开门，全片几乎不配旁白，只保留推车声与吆喝，是把株洲商业街区节奏讲清楚的一条短纪录。</p>
+            <div class="meta"><span>评分 <b>8.7</b></span><span>播放 2.4 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-fangyan-duanju12/400/300" width="400" height="300" loading="lazy" alt="株洲方言短剧《三舅的摩的》剧照">
+            <span class="badge">方言短剧</span>
+          </div>
+          <div class="body">
+            <h3>三舅的摩的 · 第 12 集</h3>
+            <div class="tags"><span>株洲话</span><span>市井喜剧</span><span>单集 6 分钟</span></div>
+            <p class="desc">以跑摩的的三舅为主角，用株洲话讲接单、还价与街坊搭讪，台词密度高、节奏快，是新观众最容易进入方言短剧的一集。</p>
+            <div class="meta"><span>评分 <b>8.9</b></span><span>播放 4.6 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-tianxin-jiepai/400/300" width="400" height="300" loading="lazy" alt="田心片区街拍合集封面">
+            <span class="badge">街头市井</span>
+          </div>
+          <div class="body">
+            <h3>田心片区街拍合集</h3>
+            <div class="tags"><span>街拍</span><span>老宿舍</span><span>黑白</span></div>
+            <p class="desc">48 张照片剪成的移动影像，镜头集中在职工宿舍阳台、小卖部与通勤路口，黑白处理让招牌与晾衣绳的线条更突出。</p>
+            <div class="meta"><span>评分 <b>8.5</b></span><span>播放 1.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-duanpian-huixiang/400/300" width="400" height="300" loading="lazy" alt="独立短片《回株洲的第七天》剧照">
+            <span class="badge">独立短片</span>
+          </div>
+          <div class="body">
+            <h3>回株洲的第七天</h3>
+            <div class="tags"><span>剧情短片</span><span>返乡题材</span><span>28 分钟</span></div>
+            <p class="desc">在外工作五年的主角回株洲处理老房，七天里与旧邻居重新熟悉。全片在董家塅实景拍摄，对白克制，结尾处理得相当干净。</p>
+            <div class="meta"><span>评分 <b>8.8</b></span><span>播放 9600</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-shiguang-yanwu/400/300" width="400" height="300" loading="lazy" alt="湘江晨雾延时摄影画面">
+            <span class="badge">延时航拍</span>
+          </div>
+          <div class="body">
+            <h3>湘江晨雾 · 5 点至 7 点</h3>
+            <div class="tags"><span>延时</span><span>晨雾</span><span>航拍</span></div>
+            <p class="desc">在石峰大桥固定机位连续拍摄两个小时的雾散过程，压缩成 3 分钟，能看到雾层从江面抬升到城市上空的完整变化。</p>
+            <div class="meta"><span>评分 <b>9.0</b></span><span>播放 2.7 万</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-chuangzuozhe-fangtan/400/300" width="400" height="300" loading="lazy" alt="创作者访谈现场拍摄布置">
+            <span class="badge">创作者访谈</span>
+          </div>
+          <div class="body">
+            <h3>访谈：一个人拍完一座城的夜</h3>
+            <div class="tags"><span>创作者访谈</span><span>夜拍</span><span>小团队</span></div>
+            <p class="desc">本地创作者谈夜拍装备、路线上如何避开强光干扰，以及为什么坚持用固定机位记录同一条江岸。谈的都是具体操作，不空谈理念。</p>
+            <div class="meta"><span>评分 <b>8.6</b></span><span>播放 7300</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhuzhou-gongjiao-xianlu/400/300" width="400" height="300" loading="lazy" alt="株洲公交线路一日记录封面">
+            <span class="badge">城市纪实</span>
+          </div>
+          <div class="body">
+            <h3>一条公交线跑完的一天</h3>
+            <div class="tags"><span>公共交通</span><span>城市观察</span><span>长镜头</span></div>
+            <p class="desc">从首班车到末班车，记录同一条线路上的乘客构成与街景变化，车厢内的对话被完整保留，是理解株洲通勤半径的一条直观材料。</p>
+            <div class="meta"><span>评分 <b>8.4</b></span><span>播放 6200</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 更新动态 -->
+    <section class="block sec-anchor" id="updates">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">UPDATES</div>
+          <h2>最新更新与社区动态</h2>
+          <div class="sub">条目上线、直播预告与档案解封记录</div>
+        </div>
+      </div>
+      <ul class="feed-list">
+        <li class="is-new"><span class="ft">湘江夜航 · 第 5 集</span><span class="fd">已完成调色，今晚 20:00 社区首映并开放弹幕讨论</span><span class="tm">11-29</span></li>
+        <li class="is-new"><span class="ft">清水塘口述史 · 第 4 辑</span><span class="fd">新增两位铸造车间退休工人访谈，附 1987 年排班表扫描件</span><span class="tm">11-28</span></li>
+        <li><span class="ft">三舅的摩的 · 第 13 集</span><span class="fd">剧本围读完成，本周日在芦淞市场实景开拍，招募两名群演</span><span class="tm">11-28</span></li>
+        <li><span class="ft">田心街拍合集 · 增补版</span><span class="fd">补入 16 张冬季照片，黑白与彩色双版本同时上线</span><span class="tm">11-27</span></li>
+        <li><span class="ft">回株洲的第七天</span><span class="fd">导演评论音轨上线，逐场解释实景拍摄时的取景取舍</span><span class="tm">11-26</span></li>
+        <li><span class="ft">湘江晨雾 · 冬季版</span><span class="fd">本周新增 11 月 24 日清晨雾层素材，时长延长至 4 分 10 秒</span><span class="tm">11-25</span></li>
+        <li><span class="ft">公交线一日记录</span><span class="fd">补充末班车返场片段，车厢同期声重新混音</span><span class="tm">11-24</span></li>
+        <li><span class="ft">创作者访谈 · 第 9 期</span><span class="fd">嘉宾为航拍团队「云下株洲」，主题是江面低空飞行许可流程</span><span class="tm">11-23</span></li>
+        <li><span class="ft">方言短剧合集</span><span class="fd">按题材重新分组为市井、家庭、职场三类，检索更方便</span><span class="tm">11-22</span></li>
+        <li><span class="ft">厂区记忆 · 器材笔记</span><span class="fd">新增老照片扫描与修复流程说明，附参数与软件设置</span><span class="tm">11-21</span></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类筛选 -->
+    <section class="block sec-anchor" id="cats">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">CATEGORIES</div>
+          <h2>按类型找条目</h2>
+          <div class="sub">点击分类即时筛选下方条目</div>
+        </div>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="影像分类筛选">
+        <button class="chip on" type="button" data-cat="all">全部</button>
+        <button class="chip" type="button" data-cat="城市纪实">城市纪实</button>
+        <button class="chip" type="button" data-cat="湘江影像">湘江影像</button>
+        <button class="chip" type="button" data-cat="厂区记忆">厂区记忆</button>
+        <button class="chip" type="button" data-cat="方言短剧">方言短剧</button>
+        <button class="chip" type="button" data-cat="独立短片">独立短片</button>
+        <button class="chip" type="button" data-cat="延时航拍">延时航拍</button>
+        <button class="chip" type="button" data-cat="创作者访谈">创作者访谈</button>
+      </div>
+      <div class="filter-result" id="filterResult">
+        <div class="fitem" data-cat="城市纪实"><b>芦淞市场凌晨四点</b><span>城市纪实 · 街头纪实 · 14 分钟</span></div>
+        <div class="fitem" data-cat="城市纪实"><b>一条公交线跑完的一天</b><span>城市纪实 · 公共交通 · 32 分钟</span></div>
+        <div class="fitem" data-cat="湘江影像"><b>湘江夜航 · 第 4 集</b><span>湘江影像 · 夜航 · 18 分钟</span></div>
+        <div class="fitem" data-cat="湘江影像"><b>石峰大桥下的货船时刻表</b><span>湘江影像 · 观察纪录 · 11 分钟</span></div>
+        <div class="fitem" data-cat="厂区记忆"><b>清水塘厂区口述史 · 第 3 辑</b><span>厂区记忆 · 口述史 · 41 分钟</span></div>
+        <div class="fitem" data-cat="厂区记忆"><b>田心宿舍楼最后一批住户</b><span>厂区记忆 · 生活记录 · 26 分钟</span></div>
+        <div class="fitem" data-cat="方言短剧"><b>三舅的摩的 · 第 12 集</b><span>方言短剧 · 市井喜剧 · 6 分钟</span></div>
+        <div class="fitem" data-cat="方言短剧"><b>屋门口的牌局</b><span>方言短剧 · 家庭日常 · 8 分钟</span></div>
+        <div class="fitem" data-cat="独立短片"><b>回株洲的第七天</b><span>独立短片 · 返乡题材 · 28 分钟</span></div>
+        <div class="fitem" data-cat="独立短片"><b>雨季不搬家</b><span>独立短片 · 剧情 · 21 分钟</span></div>
+        <div class="fitem" data-cat="延时航拍"><b>湘江晨雾 · 5 点至 7 点</b><span>延时航拍 · 晨雾 · 3 分钟</span></div>
+        <div class="fitem" data-cat="延时航拍"><b>云下株洲 · 四季航拍合集</b><span>延时航拍 · 航拍 · 9 分钟</span></div>
+        <div class="fitem" data-cat="创作者访谈"><b>访谈：一个人拍完一座城的夜</b><span>创作者访谈 · 夜拍 · 24 分钟</span></div>
+        <div class="fitem" data-cat="创作者访谈"><b>访谈：航拍许可怎么跑</b><span>创作者访谈 · 航拍 · 19 分钟</span></div>
+      </div>
+      <div class="empty-note" id="emptyNote">该分类下暂时没有匹配条目，换一个类型试试。</div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="block deep sec-anchor" id="deep">
+      <div class="eyebrow">IN DEPTH</div>
+      <h2>株洲影像的三种拍法与判断标准</h2>
+      <p class="lead">同样是拍株洲，城市纪实、厂区记忆与方言短剧在方法上差别很大，评价它们的尺子也不该是同一把。</p>
+
+      <h3>城市纪实：看信息密度，不看画面炫技</h3>
+      <p>城市纪实的核心是"这条片子让我知道了什么"。判断一条株洲街头纪实值不值得看，先看它有没有明确的时间与地点锚点——《芦淞市场凌晨四点》把机位钉在固定路口，观众能对照出市场开门前后的空间变化；《一条公交线跑完的一天》则用完整线路覆盖通勤半径。反过来，如果一条纪实片只有空镜拼接、没有具体地名与时段，信息价值就很有限。</p>
+      <ul>
+        <li><b>有锚点</b>：明确写出街区、时段、拍摄天数。</li>
+        <li><b>有同期声</b>：保留环境声而非全程配乐，市井质感才立得住。</li>
+        <li><b>有取舍</b>：知道哪一段该留长、哪一段该剪短。</li>
+      </ul>
+
+      <h3>厂区记忆：口述史的可信度分层</h3>
+      <p>厂区题材最容易出现的问题是"讲得动情但查不到据"。清水塘口述史系列做得较扎实的地方，在于每辑都附上可核对的具体材料：班组名单、排班表、老照片拍摄年份。观众可以据此判断讲述内容的可信程度。按材料完整度，大致可分为三层：</p>
+      <div class="compare">
+        <div class="cp"><h4>第一层 · 有物证</h4><p>口述配合工牌、排班表、老照片扫描件，时间地点可对照。</p></div>
+        <div class="cp"><h4>第二层 · 有交叉</h4><p>多位讲述人对同一车间细节互相印证，说法一致。</p></div>
+        <div class="cp"><h4>第三层 · 仅回忆</h4><p>单人叙述、无辅助材料，适合当氛围参考而非事实依据。</p></div>
+      </div>
+
+      <h3>方言短剧：语言准确度优先于剧情</h3>
+      <p>方言短剧的观看门槛不在剧情，而在语言。判断一条株洲话短剧是否值得追，先听前两分钟的语调节奏：真正用本地话写的台词会有自然的停顿与语气词，把普通话句子逐字替换成方言读出来的，一听就露怯。《三舅的摩的》之所以传播广，很大程度是因为台词按本地口语习惯写，还价、搭讪、埋怨的句式都对得上生活经验。</p>
+      <p>另一条标准是场景真实度。摩的、菜市场、老小区楼道这些空间本身就带信息，如果短剧把它们拍成干净布景，生活感会立刻消失。相反，实景拍摄带来的杂音、路人入镜，往往是这类内容最珍贵的部分。</p>
+
+      <h3>独立短片：先看它解决什么问题</h3>
+      <p>本地独立短片普遍预算有限，用工业级标准去要求画面并不公平。更有效的判断方式是看它有没有解决一个具体问题：《回株洲的第七天》解决的是"返乡者与旧邻居的距离感怎么用日常对话呈现"，《雨季不搬家》解决的是"连续降雨如何成为叙事压力"。如果一条短片既没有明确问题，也没有独特处理，只是把城市当背景板，那它的可看性通常不高。</p>
+    </section>
+
+    <!-- 6 观看路径 -->
+    <section class="block sec-anchor" id="guide">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">GUIDE</div>
+          <h2>第一次看株洲影像的观看顺序</h2>
+          <div class="sub">按投入时间从短到长排列，避免一上来就啃长片</div>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>先用 6 分钟试水方言短剧。</b>选《三舅的摩的》第 12 集，判断自己是否适应株洲话的语速与幽默方式，这是最快建立城市语感的方式。</li>
+        <li><b>再看 3 分钟延时。</b>《湘江晨雾 · 5 点至 7 点》没有叙事负担，适合在碎片时间建立对株洲地理的第一印象：江在哪、桥在哪、城市天际线什么形状。</li>
+        <li><b>接着看 14 分钟街头纪实。</b>《芦淞市场凌晨四点》能补上商业街区的日常节奏，看完再回看方言短剧里的市场场景，理解会明显不同。</li>
+        <li><b>然后进入 20 到 30 分钟的独立短片。</b>此时你已经熟悉城市空间，看《回株洲的第七天》时对场景的判断会更准确。</li>
+        <li><b>最后看 40 分钟以上的口述史。</b>厂区记忆系列信息密度最高，需要连续时间与笔记习惯，建议放在周末整块时间观看。</li>
+      </ol>
+      <p style="margin-top:14px;font-size:13.5px;color:var(--ink-3)">比较两条同类条目时，建议固定三个维度：信息锚点是否明确、同期声是否保留、场景是否实拍。三项都占的条目，通常值得优先投入时间。</p>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="block sec-anchor" id="faq">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">FAQ</div>
+          <h2>常见问答</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>株洲方言短剧一般多久更新一集？</summary>
+          <div class="ans">目前社区内活跃的方言短剧多为每周一更，单集 3 到 8 分钟。《三舅的摩的》为周更，遇实景拍摄受天气影响可能延后一到两天，更新会在动态区提前一天预告。</div>
+        </details>
+        <details>
+          <summary>城市纪实和街头市井有什么区别？</summary>
+          <div class="ans">城市纪实偏向有明确主题与时间跨度，比如一条公交线跑一整天、一个市场从凌晨到开门；街头市井更碎片化，多为街拍合集或短片段，强调瞬间与氛围。前者适合研究，后者适合感受。</div>
+        </details>
+        <details>
+          <summary>第一次接触株洲影像，从哪条开始看比较好？</summary>
+          <div class="ans">建议从 6 分钟的方言短剧《三舅的摩的》第 12 集入手建立语感，再看 3 分钟的《湘江晨雾》熟悉地理，最后按兴趣进入街头纪实或厂区口述史。</div>
+        </details>
+        <details>
+          <summary>厂区口述史里的说法可信吗？怎么判断？</summary>
+          <div class="ans">看有没有辅助材料。附带排班表、工牌、老照片扫描件的叙述可信度较高；多人对同一细节交叉印证也较可靠；仅单人回忆、无任何材料的，建议作为氛围参考，不作为事实依据。</div>
+        </details>
+        <details>
+          <summary>湘江影像为什么大多是延时和航拍？</summary>
+          <div class="ans">江面晨雾与夜航灯光变化慢、幅度大，延时能把两小时压缩成几分钟，正好呈现这种变化；航拍则用于表现江与城的空间关系。两者都依赖固定机位与稳定天气窗口，所以产量不高但完成度普遍较好。</div>
+        </details>
+        <details>
+          <summary>在株洲拍片，雨季光线问题怎么处理？</summary>
+          <div class="ans">本地创作者常用两种办法：一是把阴天当散射光源拍人物近景，避免高对比；二是转拍室内与厂区走廊，用窗光做主光。器材笔记频道有具体的曝光参数与后期思路记录。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 评论 -->
+    <section class="block sec-anchor" id="comments">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">COMMUNITY</div>
+          <h2>社区评论</h2>
+          <div class="sub">来自条目讨论区的最新留言</div>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <div class="cmt"><div class="who"><span class="avatar">湘</span><b>湘江边的老周</b><i>11-29</i></div><p>《湘江夜航》第 4 集的船头视角是我今年看过最稳的一段，江面反光没有过曝，看得出调色花了不少功夫。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">田</span><b>田心小李</b><i>11-29</i></div><p>口述史第 3 辑里提到的食堂作息跟我们厂几乎一样，听到"两班倒"那段有点破防。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">芦</span><b>芦淞卖布的</b><i>11-28</i></div><p>芦淞市场那条拍得挺真实，就是少了后街那段，那边凌晨更热闹，希望导演能补拍。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">阿</span><b>阿彪不彪</b><i>11-28</i></div><p>三舅的摩的第 12 集笑点密集，不过我外地朋友说听不太懂，建议加个方言字幕版本。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">石</span><b>石峰桥上吹风</b><i>11-27</i></div><p>晨雾那条的雾层变化很震撼，但结尾收得有点急，多留十秒空镜会更好。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">南</span><b>南门口小陈</b><i>11-27</i></div><p>《回株洲的第七天》结尾那场雨戏处理得克制，没有硬煽情，这点很难得。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">拍</span><b>拍片的老唐</b><i>11-26</i></div><p>访谈里讲夜拍避开强光干扰的方法很实用，我照着调整了机位，噪点确实降下来了。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">清</span><b>清水塘旧人</b><i>11-26</i></div><p>口述史第 4 辑的排班表扫描件太珍贵了，建议把年份标注再放大一点，手机上不太看得清。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">荷</span><b>荷叶塘的阿珍</b><i>11-25</i></div><p>方言短剧里"屋门口的牌局"更生活化一点，三舅系列虽然好笑但有点套路化了。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">云</span><b>云下株洲</b><i>11-25</i></div><p>航拍许可那期访谈讲得清楚，流程和窗口都说到了，比网上零散信息靠谱多了。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">老</span><b>老董家塅</b><i>11-24</i></div><p>公交线那条看哭了，跑了二十年的线路，沿途店铺换了一茬又一茬。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">阿</span><b>阿哲在河西</b><i>11-24</i></div><p>田心街拍黑白版更有味道，但彩色版能看到招牌细节，两个版本对照看挺有意思。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">雨</span><b>雨季不搬家剧组</b><i>11-23</i></div><p>谢谢大家对短片的讨论，关于结尾节奏的批评我们接受，下一部会调整剪辑。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">小</span><b>小伍同学</b><i>11-23</i></div><p>想知道那些老照片是怎么修复的，器材笔记那篇能不能出个视频版。</p></div>
+        <div class="cmt"><div class="who"><span class="avatar">湖</span><b>湖畔散步者</b><i>11-22</i></div><p>整体内容不错，就是更新节奏有点不均，厂区题材比城市纪实慢不少。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="block sec-anchor" id="news">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">NEWS</div>
+          <h2>相关资讯</h2>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://picsum.photos/seed/zhuzhou-news-yingzhan/600/400" width="600" height="400" loading="lazy" alt="株洲影像展映活动海报投影">
+          <div class="nbody">
+            <div class="nd">2026-11-28</div>
+            <h3>株洲影像冬季展映定档 12 月 13 日</h3>
+            <p>十二部本地短片集中放映，含《回株洲的第七天》导演场映后交流。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zhuzhou-news-hangpai/600/400" width="600" height="400" loading="lazy" alt="航拍设备在江边准备起飞">
+          <div class="nbody">
+            <div class="nd">2026-11-27</div>
+            <h3>湘江沿岸低空航拍报备流程调整</h3>
+            <p>部分江段新增飞行时段限制，本地航拍团队已同步更新作业安排。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zhuzhou-news-koushu/600/400" width="600" height="400" loading="lazy" alt="口述史采访录音设备与老照片">
+          <div class="nbody">
+            <div class="nd">2026-11-26</div>
+            <h3>清水塘口述史项目新增 9 位讲述人</h3>
+            <p>覆盖铸造、机修与后勤三个工种，相关录音将分批整理上线。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zhuzhou-news-fangyan/600/400" width="600" height="400" loading="lazy" alt="方言短剧拍摄现场围观人群">
+          <div class="nbody">
+            <div class="nd">2026-11-25</div>
+            <h3>株洲话短剧投稿量本季增长明显</h3>
+            <p>市井与家庭两类题材占比最高，方言字幕需求成为讨论焦点。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zhuzhou-news-xiufu/600/400" width="600" height="400" loading="lazy" alt="老照片扫描与修复工作台">
+          <div class="nbody">
+            <div class="nd">2026-11-24</div>
+            <h3>老照片修复工作组开放第二期报名</h3>
+            <p>面向有扫描设备的志愿者，任务为厂区档案照片的除尘与校色。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zhuzhou-news-gongjiao/600/400" width="600" height="400" loading="lazy" alt="公交线路沿线街景拍摄">
+          <div class="nbody">
+            <div class="nd">2026-11-22</div>
+            <h3>公交线路纪实系列将扩展至三条线路</h3>
+            <p>新增线路覆盖河西新城与老城区连接段，预计明年一月陆续上线。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="block sec-anchor" id="related">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">RELATED</div>
+          <h2>延伸方向与相关条目</h2>
+        </div>
+      </div>
+      <div class="rec-tags">
+        <a href="#deep">株洲工业搬迁影像记录</a>
+        <a href="#deep">湘江货船观察纪录</a>
+        <a href="#deep">老宿舍楼生活影像</a>
+        <a href="#deep">株洲话语气词整理</a>
+        <a href="#deep">固定机位长时段拍摄</a>
+        <a href="#deep">雨季散射光人物拍摄</a>
+        <a href="#deep">本地独立短片集资模式</a>
+        <a href="#deep">档案照片除尘与校色</a>
+      </div>
+    </section>
+
+    <!-- 11 时间线 -->
+    <section class="block sec-anchor" id="timeline">
+      <div class="block-hd">
+        <div>
+          <div class="eyebrow">TIMELINE</div>
+          <h2>厂区口述史档案进度</h2>
+          <div class="sub">按解封与上线时间排列</div>
+        </div>
+      </div>
+      <ul class="timeline">
+        <li><div class="tl-d">2026-11-28</div><div class="tl-t">第 4 辑上线</div><div class="tl-x">铸造与机修工种访谈，附 1987 年排班表扫描件。</div></li>
+        <li><div class="tl-d">2026-10-19</div><div class="tl-t">第 3 辑上线</div><div class="tl-x">六位退休工人讲述班组作息，含食堂与澡堂细节。</div></li>
+        <li><div class="tl-d">2026-09-07</div><div class="tl-t">第 2 辑上线</div><div class="tl-x">聚焦宿舍区生活，附 1990 年代住户合影。</div></li>
+        <li><div class="tl-d">2026-07-25</div><div class="tl-t">第 1 辑上线</div><div class="tl-x">项目启动访谈，梳理清水塘片区厂区分布。</div></li>
+        <li><div class="tl-d">2026-06-30</div><div class="tl-t">档案征集启动</div><div class="tl-x">面向市民征集工牌、排班表与老照片扫描件。</div></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="aside-col">
+    <div class="panel">
+      <div class="panel-h">本周热榜</div>
+      <ol class="rank-list">
+        <li><span class="no">1</span><div><span class="rk-t">湘江夜航 · 第 4 集</span><span class="rk-m">播放 3.2 万 · 评分 9.1</span></div></li>
+        <li><span class="no">2</span><div><span class="rk-t">三舅的摩的 · 第 12 集</span><span class="rk-m">播放 4.6 万 · 评分 8.9</span></div></li>
+        <li><span class="no">3</span><div><span class="rk-t">清水塘厂区口述史 · 第 3 辑</span><span class="rk-m">播放 1.8 万 · 评分 9.4</span></div></li>
+        <li><span class="no">4</span><div><span class="rk-t">湘江晨雾 · 5 点至 7 点</span><span class="rk-m">播放 2.7 万 · 评分 9.0</span></div></li>
+        <li><span class="no">5</span><div><span class="rk-t">芦淞市场凌晨四点</span><span class="rk-m">播放 2.4 万 · 评分 8.7</span></div></li>
+      </ol>
+    </div>
+    <div class="panel">
+      <div class="panel-h">今日更新</div>
+      <ul class="update-feed">
+        <li><b>湘江夜航 · 第 5 集</b> 20:00 首映</li>
+        <li><b>田心街拍 · 增补版</b> 已上线</li>
+        <li><b>口述史第 4 辑</b> 附排班表</li>
+        <li><b>三舅的摩的</b> 周日开拍招募</li>
+        <li><b>云下株洲访谈</b> 已更新</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <div class="panel-h">热门标签</div>
+      <div class="tag-cloud">
+        <a href="#picks">株洲话</a>
+        <a href="#picks">湘江</a>
+        <a href="#picks">延时</a>
+        <a href="#picks">厂区</a>
+        <a href="#picks">街头纪实</a>
+        <a href="#picks">航拍</a>
+        <a href="#picks">口述史</a>
+        <a href="#picks">独立短片</a>
+        <a href="#picks">老照片</a>
+        <a href="#picks">公交线</a>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-text">极品二区株洲</span>
+        <p>以株洲为拍摄现场的影像社区，收录城市纪实、湘江影像、厂区记忆、方言短剧与独立短片，为本地创作者提供条目归档与讨论空间。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="#overview">城市纪实</a>
+        <a href="#picks">湘江影像</a>
+        <a href="#updates">方言短剧</a>
+        <a href="#deep">独立短片</a>
+      </div>
+      <div class="foot-col">
+        <h4>观看与参与</h4>
+        <a href="#guide">观看路径</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">社区评论</a>
+        <a href="#timeline">档案进度</a>
+      </div>
+      <div class="foot-col">
+        <h4>条目索引</h4>
+        <a href="#cats">分类筛选</a>
+        <a href="#news">相关资讯</a>
+        <a href="#related">延伸方向</a>
+        <a href="#picks">精选条目</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 极品二区株洲 · 影像条目与评论由社区创作者提供</span>
+      <span class="data-note">页面内评分、播放量与条目数为社区运营记录，随更新滚动变化；封面图为示意占位，与条目实际画面不完全一致。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 分类筛选
+  var bar = document.getElementById('filterBar');
+  var result = document.getElementById('filterResult');
+  var empty = document.getElementById('emptyNote');
+  var items = result ? Array.prototype.slice.call(result.querySelectorAll('.fitem')) : [];
+
+  function applyFilter(cat){
+    var shown = 0;
+    items.forEach(function(el){
+      var ok = (cat === 'all' || el.getAttribute('data-cat') === cat);
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(empty) empty.classList.toggle('show', shown === 0);
+  }
+
+  if(bar){
+    bar.addEventListener('click', function(e){
+      var btn = e.target.closest('.chip');
+      if(!btn) return;
+      Array.prototype.forEach.call(bar.querySelectorAll('.chip'), function(c){
+        c.classList.toggle('on', c === btn);
+      });
+      applyFilter(btn.getAttribute('data-cat'));
+    });
+  }
+
+  // 站内搜索：匹配条目名与标签，滚动到分类区并给出无结果反馈
+  var q = document.getElementById('q');
+  var qbtn = document.getElementById('qbtn');
+
+  function doSearch(){
+    if(!q) return;
+    var kw = (q.value || '').trim();
+    if(!kw){
+      applyFilter('all');
+      Array.prototype.forEach.call(bar.querySelectorAll('.chip'), function(c){
+        c.classList.toggle('on', c.getAttribute('data-cat') === 'all');
+      });
+      document.getElementById('cats').scrollIntoView({behavior:'smooth', block:'start'});
+      return;
+    }
+    var shown = 0;
+    items.forEach(function(el){
+      var txt = el.textContent || '';
+      var ok = txt.indexOf(kw) !== -1;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(empty) empty.classList.toggle('show', shown === 0);
+    document.getElementById('cats').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  if(qbtn) qbtn.addEventListener('click', doSearch);
+  if(q) q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 投稿入口跳转到精选区并聚焦搜索
+  var jump = document.getElementById('jumpPicks');
+  if(jump) jump.addEventListener('click', function(){
+    document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+})();
+</script>
+</body>
+                                                                                                  </html>
